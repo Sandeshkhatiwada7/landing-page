@@ -12,6 +12,8 @@ body{
     min-height:100vh;
 }
 .sidebar{
+    display:flex;
+    flex-direction:column;
     width:250px;
     background:#f1ece7;
     border-right:1px solid #ddd;
@@ -42,6 +44,24 @@ body{
 .active{
     background:white;
     font-weight:bold;
+}
+
+.weather-card{
+    background:linear-gradient(135deg, #ffd966, #ffed4e);
+    border-radius:15px;
+    padding:20px;
+    margin-top:80px;      
+    margin-bottom:10px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(255,217,102,.2);
+}
+
+.location-info{
+    font-size:11px;
+    line-height:1.8;
+    color:#999;
+    padding-top:20px;
+    border-top:2px solid #ddd;
 }
 .content{
     flex:1;

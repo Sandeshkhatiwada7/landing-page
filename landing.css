@@ -7,3 +7,39 @@
 body{
     background:#f7f3ef;
 }
+.container{
+    display:flex;
+    min-height:100vh;
+}
+.sidebar{
+    width:250px;
+    background:#f1ece7;
+    border-right:1px solid #ddd;
+    padding:30px 20px;
+}
+.logo{
+    margin-bottom:40px;
+}
+.logo h2{
+    color:#c45d2c;
+}
+.logo span{
+    font-weight:bold;
+    font-size:22px;
+}
+.sidebar ul{
+    list-style: none;
+}
+.sidebar li{
+    padding:14px;
+    margin-bottom:8px;
+    border-radius:10px;
+    cursor:pointer;
+}
+.sidebar li:hover{
+    background:white;
+}
+.active{
+    background:white;
+    font-weight:bold;
+}

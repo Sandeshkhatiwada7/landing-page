@@ -43,3 +43,23 @@ body{
     background:white;
     font-weight:bold;
 }
+.content{
+    flex:1;
+    padding:40px;
+}
+.topbar{
+    display:flex;
+    justify-content:flex-end;
+    gap:15px;
+}
+.topbar button{
+    background:white;
+    border-radius:30px;
+    border:1px solid #ccc;
+    padding:12px 20px;
+    cursor:pointer;
+}
+button.dark-btn{
+    background:#2f241e;
+    color:white;
+}

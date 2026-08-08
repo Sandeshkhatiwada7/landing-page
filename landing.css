@@ -91,3 +91,18 @@ h1 span{
     color:#c45d2c;
     font-style:italic;
 }
+.cards-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+    margin-top:50px;
+}
+.receipt-card{
+width:350px;
+background:white;
+padding:30px;
+box-shadow:0 15px 35px rgba(0,0,0,.1);
+border-radius:30px;
+transform:rotate(-4deg);
+}

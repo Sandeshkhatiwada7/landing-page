@@ -98,11 +98,28 @@ h1 span{
     gap:40px;
     margin-top:50px;
 }
+
 .receipt-card{
-width:350px;
-background:white;
-padding:30px;
-box-shadow:0 15px 35px rgba(0,0,0,.1);
-border-radius:30px;
-transform:rotate(-4deg);
+    width:350px;
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,.1);
+    transform:rotate(-4deg);
+}
+
+.dates{
+    display:flex;
+    justify-content:space-between;
+    margin:30px 0;
+}
+
+.details p{
+    margin:10px 0;
+}
+
+.price{
+    margin-top:30px;
+    font-size:40px;
+    text-align:right;
 }
